@@ -1,3 +1,11 @@
+> **Fork note (azjhf-dev, 2026-12-10):** this fork's default branch tracks upstream [OpenScan-org/OpenScan3](https://github.com/OpenScan-org/OpenScan3). Forked to follow OpenScan development for a mini-toy-figurine scanning use case.
+>
+> **Use-case verdict:** phone capture path recommended over the Pi rig for minis - iPhone 13 Pro macro + ~S$20 turntable + cross-polarization sheets + Meshroom (CUDA) on a 5090, roughly S$40-100 total vs ~S$400-500 for the rig. Rig's only real edge is motorized repeatability.
+>
+> **Worth tracking upstream:** the creator's (Thomas's) cheaper Pi-free direction (community discussion points to ESP32 motor control + PC-side processing).
+>
+> Licence: GPL-3.0.
+
 <div id="top"></div>
 
 # OpenScan3
@@ -84,5 +92,3 @@ Join the OpenScan [Discord Server](https://discord.gg/eBdqtdkXyF) to get in touc
 Or write an email to <a href="mailto:info@openscan.eu">info@openscan.eu</a>
 
 <p align="right">(<a href="#top">back to top</a>)</p>
-
-
